@@ -470,6 +470,26 @@ facets:
       - missing SRI on third-party script
       - no integrity attribute on script tag
       - Missing Subresource Integrity
+    xs_leak:
+      description: Cross-Site Leak
+      category: Cross-Site Scripting & Client-Side
+      aliases:
+      - XS-Leak
+      - XS Leak
+      - XS-Leaks
+      - cross-site leak
+      - cross site leak
+      - Cross-Site Leak
+    html_injection:
+      description: HTML Injection
+      cwe: CWE-80
+      category: Cross-Site Scripting & Client-Side
+      aliases:
+      - HTMLi
+      - HTML injection
+      - cross-site HTML injection
+      - markup injection
+      - HTML Injection
     ssrf:
       description: Server-Side Request Forgery
       cwe: CWE-918
